@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <title>PORTIFOLIO</title>
+  </head>
+  <body>
+    <div class="grid-container">
+      <aside class="card aside card1" styles="grid-areas: side;">
+        <header class="navigation-bar">
+          <div class="logo">
+            <div class="my-logo">
+              <svg
+                id="main-logo"
+                class="logo-svg"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 512 512"
+                width="64"
+                height="64"
+              >
+                <path
+                  d="M224 0c17.7 0 32 14.3 32 32l0 208-64 0 0-208c0-17.7 14.3-32 32-32zm96 160c17.7 0 32 14.3 32 32l0 64c0 17.7-14.3 32-32 32s-32-14.3-32-32l0-64c0-17.7 14.3-32 32-32zm64 64c0-17.7 14.3-32 32-32s32 14.3 32 32l0 64c0 17.7-14.3 32-32 32s-32-14.3-32-32l0-64zM93.3 51.2L175.9 240l-69.9 0L34.7 76.8C27.6 60.6 35 41.8 51.2 34.7s35.1 .3 42.1 16.5zm27 221.3l-.2-.5 69.9 0 26.1 0c22.1 0 40 17.9 40 40s-17.9 40-40 40l-56 0c-8.8 0-16 7.2-16 16s7.2 16 16 16l56 0c39.8 0 72-32.2 72-72l0-.6c9.4 5.4 20.3 8.6 32 8.6c13.2 0 25.4-4 35.6-10.8c8.7 24.9 32.5 42.8 60.4 42.8c11.7 0 22.6-3.1 32-8.6l0 8.6c0 88.4-71.6 160-160 160l-61.7 0c-42.4 0-83.1-16.9-113.1-46.9l-11.6-11.6C77.5 429.5 64 396.9 64 363l0-27c0-32.7 24.6-59.7 56.3-63.5z"
+                  class="logo-path"
+                />
+              </svg>
+            </div>
+          </div>
+          <div class="nav-bar">
+            <div class="nav-list">
+              <span class="icon"
+                ><a href="#" onclick="showSection('home-section')"
+                  ><i class="fa-solid fa-house"></i></a
+              ></span>
+            </div>
+            <div class="nav-list">
+              <span class="icon"
+                ><a href="#" onclick="showSection('about-section')"
+                  ><i class="fa-solid fa-user"></i></a
+              ></span>
+            </div>
+            <div class="nav-list">
+              <span class="icon"
+                ><a href="#" onclick="showSection('resume-section')"
+                  ><i class="fa-solid fa-file-lines"></i></a
+              ></span>
+            </div>
+            <div class="nav-list">
+              <span class="icon"
+                ><a href="#" onclick="showSection('projects-section')"
+                  ><i class="fa-solid fa-diagram-project"></i></a
+              ></span>
+            </div>
+
+            <div class="nav-list">
+              <span class="icon"
+                ><a href="#" onclick="showSection('contact-section')"
+                  ><i class="fa-solid fa-envelope"></i></a
+              ></span>
+            </div>
+          </div>
+          <div class="profile">
+            <img src="assert/images/shark-yello.jpeg" alt="" class="image" />
+          </div>
+        </header>
+      </aside>
+      <main class="card main" styles="grid-areas: main;">
+        <section class="hero home-section" id="home-section">
+          <div class="social-icons-container">
+            <div class="social-icons">
+              <div class="icon-container">
+                <a href="#" target="_blank" rel="noopener">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+              </div>
+              <div class="icon-container">
+                <a href="#" target="_blank" rel="noopener">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+              </div>
+              <div class="icon-container">
+                <a href="#" target="_blank" rel="noopener">
+                  <i class="fa-brands fa-telegram"></i>
+                </a>
+              </div>
+              <div class="icon-container">
+                <a href="#" target="_blank" rel="noopener">
+                  <i class="fa-brands fa-whatsapp"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="container container1">
+            <div class="about-container">
+              <div class="about-center">
+                <h2 class="name">
+                  Hey,<span class="actual-name">im Chris.</span>
+                </h2>
+                <h2 class="developer">Web Developer</h2>
+              </div>
+              <p class="myAbout-text">
+                I am a web developer with a passion for creating Fast, Secure,
+                Expert User Interfaces And Functional Websites. I am always
+                eager to learn new technologies and improve my skills.
+              </p>
+            </div>
+          </div>
+          <div class="container container2">
+            <div class="cards-row">
+              <div class="card-item">
+                <i class="fa-solid fa-bolt"></i>
+                <h3>Fast Delivery</h3>
+                <p>
+                  Quick turnaround for your projects, without compromising
+                  quality.
+                </p>
+              </div>
+              <div class="card-item">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>Secure Code</h3>
+                <p>
+                  Your website will be robust and secure, following best
+                  practices.
+                </p>
+              </div>
+              <div class="card-item">
+                <i class="fa-solid fa-star"></i>
+                <h3>Top Quality</h3>
+                <p>
+                  Pixel-perfect, responsive, and user-friendly interfaces every
+                  time.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="about-section" id="about-section" style="display: none">
+          <div class="about-me-content">
+           
+            <div class="aboot-paragraph">
+              <h2>About Me</h2>
+              <p>
+                Hello! I'm <strong>Chris Cuadrado,</strong> an experienced
+                fullstack web developer with a passion for creating dynamic and
+                responsive web applications. I have worked on various notable
+                projects and with organisations. My mission is to deliver
+                high-quality software solutions, and I believe in continuous
+                learning and improvement. I specialize in JavaScript, React, and
+                Node.js, etc. Focusing on building scalable and efficient web
+                applications. Outside of work, I enjoy hiking and photography,
+                which inspires me in my creative process. Feel free to contact
+                me for collaborations or just to say hi!
+              </p>
+            </div>
+
+            <div class="download-resume">
+              <p>
+                You can also download my resume to learn more about my skills
+                and experience.
+              </p>
+              <a href="assets/Chris_Resume.pdf" download>Download My Resume</a>
+            </div>
+          </div>
+        </section>
+        <section
+          class="resume-section"
+          id="resume-section"
+          style="display: none"
+        >
+          <div class="about-me-short">
+            <div class="about-me-grid">
+              <div class="about-me-box">
+                <div class="my-picture">
+                  <img
+                    src="assert/images/shark-yello.jpeg"
+                    alt="My Picture"
+                    class="my-picture-image"
+                  />
+                </div>
+              </div>
+              <div class="about-me-box">
+                <div class="interest-contaainer">
+                  <h3 class="interest-title">ChriS Cuad</h3>
+                  <div class="interest-list">
+                    <div class="interests"><h5>Gender : Male</h5></div>
+                    <div class="interests"><h5>Age : 25</h5></div>
+                    <div class="interests">
+                      <h5>Location : Malawi-Mzuzu</h5>
+                    </div>
+                    <div class="interests"><h5>Nationality : Malawian</h5></div>
+                  </div>
+                </div>
+              </div>
+              <div class="about-me-box">
+                <div class="interest-contaainer">
+                  <h3 class="interest-title">Interest</h3>
+                  <div class="interest-list">
+                    <div class="interests">
+                      <span class="skill-icon"
+                        ><i class="fa-solid fa-code"></i> Coding</span
+                      >
+                    </div>
+                    <div class="interests">
+                      <h5>
+                        <span class="skill-icon"
+                          ><i class="fa-solid fa-futbol"></i> Football</span
+                        >
+                        Football
+                      </h5>
+                    </div>
+                    <div class="interests">
+                      <span class="skill-icon"
+                        ><i class="fa-solid fa-drafting-compass"></i> Technical
+                        Drawing</span
+                      >
+                    </div>
+                    <div class="interests">
+                      <span class="skill-icon"
+                        ><i class="fa-solid fa-car"></i> Automotive</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="experience-skill-education-container">
+            <div class="experience">
+              <h3 class="experience-title">Experience</h3>
+              <div class="experience-grid">
+                <div class="exp-box experience3">
+                  <div class="logo-role-duration">
+                    <div class="logo-container">
+                      <img
+                        src="assert/images/genarchion.jpg"
+                        alt=""
+                        class="image"
+                      />
+                    </div>
+                    <div class="role-container">
+                      <h3>Genarchion</h3>
+                      <h4>Fullstack Developer</h4>
+                    </div>
+                    <div class="duration-container">
+                      <span class="duration">2023-2024</span>
+                    </div>
+                  </div>
+                  <div class="tasks">
+                    <ul>
+                      <li>> Deploys and maintains web applications</li>
+                      <li>> Writes and maintains technical documentation</li>
+                      <li>> Participates in code reviews and team meetings</li>
+                      <li>
+                        > Stays updated with new technologies and best practices
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="exp-box experience3">
+                  <div class="logo-role-duration">
+                    <div class="logo-container">
+                      <img
+                        src="assert/images/genarchion.jpg"
+                        alt=""
+                        class="image"
+                      />
+                    </div>
+                    <div class="role-container">
+                      <h3>Genarchion</h3>
+                      <h4>Fullstack Developer</h4>
+                    </div>
+                    <div class="duration-container">
+                      <span class="duration">2023-2024</span>
+                    </div>
+                  </div>
+                  <div class="tasks">
+                    <ul>
+                      <li>> Develops both frontend and backend applications</li>
+                      <li>> Designs and manages databases</li>
+                      <li>> Integrates APIs and third-party services</li>
+                      <li>
+                        > Collaborates with designers and other developers
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="exp-box experience3">
+                  <div class="logo-role-duration">
+                    <div class="logo-container">
+                      <img
+                        src="assert/images/genarchion.jpg"
+                        alt=""
+                        class="image"
+                      />
+                    </div>
+                    <div class="role-container">
+                      <h3>Genarchion</h3>
+                      <h4>Fullstack Developer</h4>
+                    </div>
+                    <div class="duration-container">
+                      <span class="duration">2023-2024</span>
+                    </div>
+                  </div>
+                  <div class="tasks">
+                    <ul>
+                      <li>> Ensures application security and performance</li>
+                      <li>> Deploys and maintains web applications</li>
+                      <li>> Writes and maintains technical documentation</li>
+                      <li>> Participates in code reviews and team meetings</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="exp-box experience3">
+                  <div class="logo-role-duration">
+                    <div class="logo-container">
+                      <img
+                        src="assert/images/genarchion.jpg"
+                        alt=""
+                        class="image"
+                      />
+                    </div>
+                    <div class="role-container">
+                      <h3>Genarchion</h3>
+                      <h4>Fullstack Developer</h4>
+                    </div>
+                    <div class="duration-container">
+                      <span class="duration">2023-2024</span>
+                    </div>
+                  </div>
+                  <div class="tasks">
+                    <ul>
+                      <li>> Develops both frontend and backend applications</li>
+                      <li>> Designs and manages databases</li>
+                      <li>> Troubleshoots and debugs code</li>
+                      <li>> Ensures application security and performance</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="skill-education-container">
+              <div class="skills-box">
+                <h3 class="skill-title">Skills</h3>
+                <div class="skills-container">
+                  <div class="skill-coding-container">
+                    <h3 class="coding">Coding</h3>
+                    <div class="skill-list">
+                      <div class="skill-item">
+                        <span class="skill-icon"
+                          ><i class="fa-brands fa-html5"></i
+                        ></span>
+                        <span class="skill-name">HTML5</span>
+                      </div>
+                      <div class="skill-item">
+                        <span class="skill-icon"
+                          ><i class="fa-brands fa-css3-alt"></i
+                        ></span>
+                        <span class="skill-name">CSS3</span>
+                      </div>
+                      <div class="skill-item">
+                        <span class="skill-icon"
+                          ><i class="fa-brands fa-js"></i
+                        ></span>
+                        <span class="skill-name">JavaScript</span>
+                      </div>
+                      <div class="skill-item">
+                        <span class="skill-icon"
+                          ><i class="fa-brands fa-react"></i
+                        ></span>
+                        <span class="skill-name">React</span>
+                      </div>
+                      <div class="skill-item">
+                        <span class="skill-icon"
+                          ><i class="fa-brands fa-node-js"></i
+                        ></span>
+                        <span class="skill-name">Node.js</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="skill-design-container">
+                    <h3 class="design">Design</h3>
+                    <div class="skill-list">
+                      <div class="skill-item">
+                        <span class="skill-icon"
+                          ><i class="fa-brands fa-figma"></i
+                        ></span>
+                        <span class="skill-name">Figma</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="skill-database-container">
+                    <h3 class="database">Database</h3>
+                    <div class="skill-list">
+                      <div class="skill-item">
+                        <span class="skill-icon"
+                          ><i class="fa-brands fa-mongodb"></i
+                        ></span>
+                        <span class="skill-name">MongoDB</span>
+                      </div>
+                      <div class="skill-item">
+                        <span class="skill-icon"
+                          ><i class="fa-solid fa-database"></i
+                        ></span>
+                        <span class="skill-name">MySQL</span>
+                      </div>
+                      <!-- <div class="skill-item">
+                        <span class="skill-icon"
+                          ><i class="fa-solid fa-database"></i
+                        ></span>
+                        <span class="skill-name">PostgreSQL</span>
+                      </div> -->
+                    </div>
+                  </div>
+                  <div class="skill-tools-container">
+                    <h3 class="tools">Tools</h3>
+                    <div class="skill-list">
+                      <div class="skill-item">
+                        <span class="skill-icon"
+                          ><i class="fa-brands fa-git-alt"></i
+                        ></span>
+                        <span class="skill-name">Git</span>
+                      </div>
+                      <div class="skill-item">
+                        <span class="skill-icon"
+                          ><i class="fa-brands fa-github"></i
+                        ></span>
+                        <span class="skill-name">GitHub</span>
+                      </div>
+                      <div class="skill-item">
+                        <span class="skill-icon"
+                          ><i class="fa-brands fa-docker"></i
+                        ></span>
+                        <span class="skill-name">Docker</span>
+                      </div>
+                      <div class="skill-item">
+                        <span class="skill-icon"
+                          ><i class="fa-solid fa-cloud"></i
+                        ></span>
+                        <span class="skill-name">AWS</span>
+                      </div>
+                      <div class="skill-item">
+                        <span class="skill-icon"
+                          ><i class="fa-solid fa-server"></i
+                        ></span>
+                        <span class="skill-name">Linux</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="skill-spoken-languages-container">
+                    <h3 class="spoken-languages">Languages</h3>
+                    <div class="skill-list">
+                      <div class="skill-item">
+                        <span class="skill-icon"
+                          ><i class="fa-solid fa-language"></i
+                        ></span>
+                        <span class="skill-name">English</span>
+                      </div>
+                      <div class="skill-item">
+                        <span class="skill-icon"
+                          ><i class="fa-solid fa-language"></i
+                        ></span>
+                        <span class="skill-name">Spanish</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="education-box">
+                <h3 class="education-title">Education</h3>
+                <div class="education-container">
+                  <div class="logo-role-duration">
+                    <div class="logo-container">
+                      <img
+                        src="assert/images/unilia-logo.png"
+                        alt=""
+                        class="image"
+                      />
+                    </div>
+                    <div class="role-container">
+                      <h3>Web Security</h3>
+                      <h4>Search + AI Diploma</h4>
+                    </div>
+                    <div class="duration-container">
+                      <span class="duration">2023-2024</span>
+                    </div>
+                  </div>
+                  <div class="logo-role-duration">
+                    <div class="logo-container">
+                      <img
+                        src="assert/images/unilia-logo.png"
+                        alt=""
+                        class="image"
+                      />
+                    </div>
+                    <div class="role-container">
+                      <h3>Web Development</h3>
+                      <h4>Youtube University Degree</h4>
+                    </div>
+                    <div class="duration-container">
+                      <span class="duration">2023-2024</span>
+                    </div>
+                  </div>
+                  <div class="logo-role-duration">
+                    <div class="logo-container">
+                      <img
+                        src="assert/images/unilia-logo.png"
+                        alt=""
+                        class="image"
+                      />
+                    </div>
+                    <div class="role-container">
+                      <h3>Web Design</h3>
+                      <h4>Telegram University</h4>
+                    </div>
+                    <div class="duration-container">
+                      <span class="duration">2023-2024</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section
+          class="projects-section"
+          id="projects-section"
+          style="display: none"
+        >
+          <div class="Projecte-heading-container"><h2>My Projects</h2></div>
+          <div class="project-list">
+            <div class="project-item">
+              <!-- 1. Project & Real World Solution -->
+              <div class="project-name project-square">
+                <span class="project-icon"
+                  ><i class="fa-solid fa-lightbulb"></i
+                ></span>
+                <h3>Portfolio Website</h3>
+                <p>
+                  A personal portfolio that showcases my work and skills. It
+                  helps potential clients and employers quickly understand my
+                  expertise and contact me easily.
+                </p>
+              </div>
+              <!-- 2. Tech Stack -->
+              <div class="tech-stack project-square">
+                <span class="project-icon"
+                  ><i class="fa-solid fa-code"></i
+                ></span>
+                <h3>Tech Stack</h3>
+                <ul>
+                  <li>
+                    <span class="language-icon"
+                      ><i class="fa-brands fa-html5"></i
+                    ></span>
+                    HTML5
+                  </li>
+                  <li>
+                    <span class="language-icon"
+                      ><i class="fa-brands fa-css3-alt"></i
+                    ></span>
+                    CSS3
+                  </li>
+                  <li>
+                    <span class="language-icon"
+                      ><i class="fa-brands fa-js"></i
+                    ></span>
+                    JavaScript
+                  </li>
+                </ul>
+              </div>
+              <!-- 3. Where to Find -->
+              <div class="project-location project-square">
+                <span class="project-icon"
+                  ><i class="fa-solid fa-location-dot"></i
+                ></span>
+                <h3>Find it here</h3>
+                <a
+                  href="https://github.com/yourusername/portfolio"
+                  target="_blank"
+                >
+                  <i class="fa-brands fa-github"></i> GitHub Repo
+                </a>
+                <br />
+                <!-- <a href="https://your-portfolio-demo.com" target="_blank">
+                  <i class="fa-solid fa-globe"></i> Live Demo
+                </a> -->
+              </div>
+            </div>
+
+            <div class="project-item">
+              <!-- 1. Project & Real World Solution -->
+              <div class="project-name project-square">
+                <span class="project-icon"
+                  ><i class="fa-solid fa-lightbulb"></i
+                ></span>
+                <h3>Portfolio Website</h3>
+                <p>
+                  A personal portfolio that showcases my work and skills. It
+                  helps potential clients and employers quickly understand my
+                  expertise and contact me easily.
+                </p>
+              </div>
+              <!-- 2. Tech Stack -->
+              <div class="tech-stack project-square">
+                <span class="project-icon"
+                  ><i class="fa-solid fa-code"></i
+                ></span>
+                <h3>Tech Stack</h3>
+                <ul>
+                  <li>
+                    <span class="language-icon">
+                      <!-- MongoDB SVG logo -->
+                      <svg width="24" height="24" viewBox="0 0 24 24">
+                        <path
+                          fill="#47A248"
+                          d="M12 2C12 2 7 8.5 7 13.5C7 17.5 10.5 22 12 22C13.5 22 17 17.5 17 13.5C17 8.5 12 2 12 2ZM12 20C11.5 20 8 15.5 8 13.5C8 10.5 12 4.5 12 4.5C12 4.5 16 10.5 16 13.5C16 15.5 12.5 20 12 20Z"
+                        />
+                      </svg>
+                      MongoDB Atlas
+                    </span>
+                  </li>
+                  <li>
+                    <span class="language-icon"
+                      ><i class="fa-brands fa-express"></i
+                    ></span>
+                    Express.js
+                  </li>
+                  <li>
+                    <span class="language-icon"
+                      ><i class="fa-brands fa-node-js"></i
+                    ></span>
+                    Node.js
+                  </li>
+                  <li>
+                    <span class="language-icon"
+                      ><i class="fa-brands fa-react"></i
+                    ></span>
+                    React
+                  </li>
+                </ul>
+              </div>
+              <!-- 3. Where to Find -->
+              <div class="project-location project-square">
+                <span class="project-icon"
+                  ><i class="fa-solid fa-location-dot"></i
+                ></span>
+                <h3>Find it here</h3>
+                <a
+                  href="https://github.com/yourusername/portfolio"
+                  target="_blank"
+                >
+                  <i class="fa-brands fa-github"></i> GitHub Repo
+                </a>
+                <br />
+                <!-- <a href="https://your-portfolio-demo.com" target="_blank">
+                  <i class="fa-solid fa-globe"></i> Live Demo
+                </a> -->
+              </div>
+            </div>
+            <!-- Add more projects as needed -->
+          </div>
+        </section>
+        <section
+          class="contact-section"
+          id="contact-section"
+          style="display: none"
+        >
+          <div class="contacts-container">
+            <div class="contact-info-container">
+              <h3>CONTACT INFO</h3>
+              <div class="contact-info">
+                <div class="infos-container">
+                  <div class="info-icon">
+                    <i class="fa-solid fa-envelope"></i>
+                  </div>
+                  <div class="information">
+                    <h1>MAIL</h1>
+                    <h4>info@peacemaker.com</h4>
+                    <h4>info@peacemaker.com</h4>
+                  </div>
+                </div>
+                <div class="infos-container">
+                  <div class="info-icon">
+                    <i class="fa-solid fa-phone"></i>
+                  </div>
+                  <div class="information">
+                    <h1>CONTACTS</h1>
+                    <h4>+265 999 88 77 66</h4>
+                    <h4>+265 888 77 66 55</h4>
+                  </div>
+                </div>
+                <div class="infos-container">
+                  <div class="info-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                  </div>
+                  <div class="information">
+                    <h1>LOCATION</h1>
+                    <h4>11 spongebob street, bukin-bottom,</h4>
+                    <h4>ANTANTIC-OCEAN-Q21</h4>
+                    <h4></h4>
+                  </div>
+                </div>
+              </div>
+              <div class="social-info">
+                <h3>SOCIAL INFO</h3>
+                <div class="social">
+                  <div class="social-icons">
+                    <div class="icon-container">
+                      <a href="#" target="_blank" rel="noopener">
+                        <i class="fa-brands fa-facebook-f"></i>
+                      </a>
+                    </div>
+                    <div class="icon-container">
+                      <a href="#" target="_blank" rel="noopener">
+                        <i class="fa-brands fa-instagram"></i>
+                      </a>
+                    </div>
+                    <div class="icon-container">
+                      <a href="#" target="_blank" rel="noopener">
+                        <i class="fa-brands fa-telegram"></i>
+                      </a>
+                    </div>
+                    <div class="icon-container">
+                      <a href="#" target="_blank" rel="noopener">
+                        <i class="fa-brands fa-whatsapp"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="fill-form-container">
+              <form class="contact-form">
+                <h2>Let's work <span class="together">together.</span></h2>
+                <input
+                  type="text"
+                  name="name"
+                  placeholder="Your Name*"
+                  required
+                />
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="Your Email*"
+                  required
+                />
+                <input
+                  type="text"
+                  name="subject"
+                  placeholder="Your subject*"
+                  required
+                />
+                <textarea
+                  name="message"
+                  placeholder="Your Message*"
+                  required
+                ></textarea>
+                <button type="submit">Send massage</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Or email me at
+            <a href="mailto:youremail@example.com">youremail@example.com</a>
+          </p> -->
+        </section>
+      </main>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>

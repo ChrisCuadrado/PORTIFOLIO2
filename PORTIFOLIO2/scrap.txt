@@ -1,0 +1,685 @@
+.button {
+  cursor: pointer;
+  width: 50px;
+  height: 50px;
+  border-radius: 50px;
+  border: none;
+  background: linear-gradient(120deg, #833ab4, #fd1d1d, #fcb045);
+  position: relative;
+  z-index: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 10px;
+  transition: 0.1s;
+}
+.button svg {
+  color: white;
+  width: 30px;
+  height: 30px;
+  z-index: 9;
+}
+
+.button:nth-child(3) {
+  background: linear-gradient(120deg, #02ff2c, #008a12);
+}
+
+.button:nth-child(4) {
+  background: rgb(69, 187, 255);
+}
+
+.button:nth-child(5) {
+  background: rgb(255, 33, 33);
+}
+
+.button:nth-child(6) {
+  background: black;
+}
+
+.button:active {
+  transform: scale(0.85);
+}
+
+.button::before {
+  content: "";
+  position: absolute;
+  width: 55px;
+  height: 55px;
+  background-color: #212121;
+  border-radius: 50px;
+  z-index: -1;
+  border: 0px solid rgba(255, 255, 255, 0.411);
+  transition: 0.4s;
+}
+
+.button:hover::before {
+  width: 0px;
+  height: 0px;
+}
+
+<div class="about-container">
+              <h2 class="name">Hey,<span class=" actual-name">im Chris.</span> </h2>
+               <h2 class="developer">Web Developer</h2>
+                <p class="myAbout-text">
+                  I am a web developer with a passion for creating Fast, Secure, Expert User Interfaces And
+                  Functional Websites. I am always eager to learn new technologies and improve my skills.
+                </p>
+               </div>
+
+about-container {
+  padding-top: 8rem;
+  height: 100%;
+  width: 50%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.myAbout,
+.developer {
+  /* font-family: "Aref Ruqaa", serif; */
+  font-weight: 700;
+  font-style: normal;
+  font-size: clamp(7rem, 12vw, 3rem);
+  line-height: 7rem;
+}
+.name,
+.developer,
+.div-buttons {
+  margin: 0%;
+  /* margin-left: 6rem; */
+}
+.name,
+.link-button {
+  font-weight: 700;
+  font-style: normal;
+  font-size: 1.5rem;
+}
+.name .actual-name {
+  color: #6452b8;
+  text-shadow: 0 0 10px #6452b8, 0 0 20px #6452b8; /* Neon glow effect */
+  font-weight: bold; /* Optional: Make the text bold */
+  font-size: 2rem; /* Adjust font size as needed */
+}
+
+.myAbout-text {
+  width: 35%;
+  position: absolute;
+  left: 2%;
+  bottom: 5%;
+  font-style: normal;
+  font-size: 1.5rem;
+  color: #928fc0;
+  border-bottom: 2px solid #6452b8; /* Subtle border */
+  border-radius: 2rem; /* Rounded corners */
+  backdrop-filter: blur(10px); /* Blur effect */
+  -webkit-backdrop-filter: blur(10px); /* For Safari support */
+  /*  box-shadow: 0 0 10px #503886;  Neon glow effect */
+}
+@import url("https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Handlee&family=Megrim&family=Poetsen+One&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Handlee", cursive;
+  font-style: normal;
+}
+/* .handlee-regular {
+  font-family: "Handlee", cursive;
+  font-weight: 400;
+  font-style: normal;
+} */
+
+body {
+  margin: auto;
+  padding-top: 2.5rem;
+  padding-inline: 0.5rem;
+  font-family: "Poppins", sans-serif;
+  background-color: #3f3f3f;
+  color: #fff;
+}
+.grid-container {
+  /* height: 100vh; */
+  /* border: 1rem solid white; */
+  display: grid;
+  grid-template-columns: 10rem auto;
+  grid-template-rows: 1000px;
+  gap: 0.5rem;
+}
+
+.card {
+  text-align: center;
+}
+/* aside */
+.grid-container .aside {
+  background-color: inherit;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.card1 .navigation-bar {
+  padding-block: 0.5rem;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #3f3f3f;
+  border-radius: 8rem;
+  box-shadow: 0 0 1rem rgba(255, 255, 255, 0.2);
+}
+.nav-bar {
+  height: 60%;
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  background: rgba(30, 30, 60, 0.25);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 8rem;
+  box-shadow: 0 0 1rem rgba(255, 255, 255, 0.2);
+}
+.card1 .nav-list a {
+  color: white;
+  list-style-type: none;
+  text-decoration: none;
+}
+.fa-solid {
+  font-size: 3rem;
+  color: #fff;
+}
+.fa-solid:hover {
+  color: #ff9800;
+  text-shadow: 0 0 10px #ff9800;
+  transition: color 0.3s, text-shadow 0.3s;
+}
+.profile,
+.logo {
+  width: 8rem;
+  height: 8rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(30, 30, 60, 0.25);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 50%;
+}
+.image,
+.my-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.my-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* -------main --------*/
+.main {
+  padding: 0;
+  /* background-color: pink; */
+}
+.main .hero {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  /* background-color: tomato; */
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.hero .container {
+  /* background-color: #000000; */
+  color: #fff;
+}
+.hero .container1 {
+  width: 80%;
+  height: 100%;
+  background-image: url("images/orange-ai.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.container1 {
+  clip-path: path(
+    "M 10,100 A 100,100 0,0,1 100,10 L 1150,10 A 100,100 0,0,1 1250,100 L 1250,620 A 100,100 0,0,1 1150,720 L 800,720 A 100,100 0,0,0 700,820 L 700,920 A 100,100 0,0,1 600,990 L 100,990 A 100,100 0,0,1 10,920 Z"
+  );
+}
+.hero .hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.expertize {
+  z-index: 1;
+  position: absolute;
+  bottom: 1%;
+  left: 42%;
+  border-radius: 4rem;
+  width: 32rem;
+  height: 15rem;
+  /* background-color: #000000; */
+  /* background-image: url("images/f77c389e-e549-4760-aac4-de24e11da76d.jpeg"); */
+  /* background-size: cover; */
+  background: rgba(30, 30, 60, 0.25);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.social-icons {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.icon-container {
+  width: 6rem;
+  background: #222;
+  border-radius: 50%;
+  padding: 0.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s;
+  box-shadow: 0 0 1rem rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+}
+.icon-container i {
+  color: #ff9800; /* Orange */
+  text-shadow: 0 0 10px #ff9800;
+  font-size: 4.5rem;
+  transition: color 0.3s;
+}
+/* Facebook */
+.icon-container a:hover .fa-facebook-f {
+  color: #1877f3;
+}
+.icon-container:hover {
+  background: #fff;
+}
+.icon-container:hover .fa-instagram {
+  color: transparent;
+  background: radial-gradient(
+    circle at 30% 110%,
+    #fdf497 0%,
+    #fdf497 5%,
+    #fd5949 45%,
+    #d6249f 60%,
+    #285aeb 90%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.icon-container a:hover .fa-telegram {
+  color: #229ed9;
+}
+
+.icon-container a:hover .fa-whatsapp {
+  color: #25d366;
+}
+.container1 .about-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* background: rgba(30, 30, 60, 0.7);
+    backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px); */
+  /* background-color: #000; */
+  background: rgba(30, 30, 60, 0.25);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 8rem;
+  overflow: hidden;
+}
+
+.about-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1 1 auto;
+  width: 100%;
+  height: 100%;
+}
+
+.name {
+  font-weight: 700;
+  font-size: 3rem;
+  margin: 0;
+}
+
+.name .actual-name {
+  color: #ff9800; /* Orange */
+  text-shadow: 0 0 10px #ff9800, 0 0 20px #ff9800, 0 0 30px #ff9800;
+  font-weight: bold;
+  font-size: 3.5rem;
+}
+
+.developer {
+  font-style: normal;
+  font-weight: 900;
+  font-size: clamp(8.5rem, 2vw, 9rem);
+  margin: 0;
+}
+
+.myAbout-text {
+  width: 50%;
+  height: fit-content;
+  position: absolute;
+  left: 2rem;
+  right: 2rem;
+  bottom: 4rem;
+  font-size: 1.5rem;
+  color: #928fc0;
+  /* border-bottom: 2px solid #6452b8; */
+  border-radius: 3rem;
+  padding: 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+  text-align: justify;
+}
+.container2 {
+  width: 28%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4rem;
+  background: rgba(30, 30, 60, 0.25);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+.cards-row {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 3.5rem;
+  width: 100%;
+}
+
+.card-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 95%;
+  height: 18rem;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  transition: transform 0.2s;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 4rem;
+  box-shadow: 0 4px 24px #0002;
+}
+
+.card-item i {
+  font-size: 2.5rem;
+  color: #ff9800;
+  margin-bottom: 1rem;
+}
+
+.card-item h3 {
+  margin: 0.5rem 0 1rem 0;
+  color: #ff9800;
+  font-size: 2rem;
+}
+
+.card-item p {
+  color: #928fc0;
+  font-size: 1.5rem;
+}
+
+.card-item:hover {
+  transform: translateY(-10px) scale(1.04);
+}
+/* ================ ABOUT SECTIOIN  ============= */
+.main .hero {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  /* background-color: tomato; */
+  /* display: flex; */
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+
+
+.card1 .nav-list a.active,
+.card1 .nav-list a:focus {
+  color: var(--accent-purple);
+  text-shadow: 0 0 10px var(--accent-purple);
+  outline: none;
+}
+
+.card1 .nav-list a:hover i {
+  transform: scale(1.1) rotate(-8deg);
+  transition: transform 0.2s;
+}
+
+.card1 .nav-list a:focus-visible {
+  outline: 2px solid var(--accent-orange);
+  border-radius: 0.5rem;
+}
+
+The "About" section of a portfolio website typically serves to introduce the creator (whether an individual or a company) and provide context about their work, values, and goals. Here are common elements and content you might find in the "About" section:
+1. Personal Introduction
+
+
+A brief biography or history, including the person's name, background, and professional journey.
+
+Information on education, relevant skills, and qualifications.
+
+
+2. Mission Statement
+
+
+A clear statement of purpose that reflects personal or organizational values and goals.
+
+Explanation of what motivates the creator and what they aim to achieve through their work.
+
+
+3. Professional Experience
+
+
+Overview of relevant work experience, including previous roles, key projects, or notable companies worked with.
+
+Highlights of achievements, awards, or recognitions received.
+
+
+4. Skills and Expertise
+
+
+A summary of skills and areas of expertise relevant to the work showcased in the portfolio.
+
+Mention of specific technologies, methodologies, or design principles used.
+
+
+5. Philosophy and Approach
+
+
+Insights into the creator’s working style, philosophy towards design or development, and project management.
+
+Explanation of how they approach client work or personal projects.
+
+
+6. Personal Touch
+
+
+A glimpse into personal interests or hobbies that complement their professional identity.
+
+Anecdotes or stories that humanize the creator and make them relatable.
+
+
+7. Visual Elements
+
+
+Photographs, illustrations, or graphics that represent the creator or their work environment.
+
+A video introduction or animation that conveys personality.
+
+
+8. Contact Information
+
+
+Invitation for visitors to connect or inquire about opportunities.
+
+Links to social media profiles or professional networks.
+
+
+9. Call to Action
+
+
+Encouragement for visitors to explore the portfolio, view specific projects, or reach out for collaboration.
+
+Prompts to sign up for newsletters or follow on social media.
+
+
+Example of Content Structure:
+
+
+:root {
+  --html5: #e44d26;
+  --css3: #1572b6;
+  --js: #f7df1e;
+  --react: #61dafb;
+  --nodejs: #339933;
+  --php: #777bb4;
+  --bootstrap: #7952b3;
+  --git: #f34f29;
+  --xhtml: #0055a4;
+  --mongodb: #47a248;
+  --nextjs: #000;
+  --expressjs: #000;
+  --tailwind: #38bdf8;
+  --typescript: #3178c6;
+  --vanillajs: #f7df1e;
+  /* Add new root colors for any additional icons */
+  --python: #3776ab;
+  --java: #ea2d2e;
+  --csharp: #178600;
+  --docker: #2496ed;
+  --graphql: #e535ab;
+  --sass: #cc6699;
+}
+
+
+.skill-icon .fa-html5      { color: var(--html5); }
+.skill-icon .fa-css3-alt   { color: var(--css3); }
+.skill-icon .fa-js         { color: var(--js); }
+.skill-icon .fa-react      { color: var(--react); }
+.skill-icon .fa-node-js    { color: var(--nodejs); }
+.skill-icon .fa-php        { color: var(--php); }
+.skill-icon .fa-bootstrap  { color: var(--bootstrap); }
+.skill-icon .fa-git-alt    { color: var(--git); }
+
+.skill-icon .fa-database   { color: var(--mongodb); }
+.skill-icon .fa-n          { color: var(--nextjs); }
+.skill-icon .fa-express    { color: var(--expressjs); }
+.skill-icon .fa-tailwind   { color: var(--tailwind); }
+.skill-icon .fa-typescript { color: var(--typescript); }
+
+
+
+
+
+.skill-icon .fa-figma      { color: var(--figma); }
+.skill-icon .fa-database   { color: var(--mysql); }      
+.skill-icon .fa-aws        { color: var(--aws); }
+.skill-icon .fa-linux      { color: var(--linux); }
+.skill-icon .fa-language   { color: var(--english); }   
+.skill-icon .fa-flag-spain { color: var(--spanish); }  
+
+/* Add more as needed for any new icons */
+
+<i class="fa-solid fa-envelope"></i>
+ <span class="project-icon"
+                  ><i class="fa-solid fa-location-dot"></i
+                ></span>
+
+.circle {
+  width: 40rem;
+  height: 40rem;
+  border-radius: 50%;
+  background: linear-gradient(
+    135deg,
+    #8db600,
+    #69ffdf,
+    #ffd700
+  ); /* Apple green, orange pink, yellow */
+  background-size: 300% 300%; /* For animation effect */
+  animation: gradientAnimation 6s ease infinite; /* Optional animation */
+}
+
+
+/* Optional animation for a dynamic gradient effect */
+@keyframes gradientAnimation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.circle {
+  width: 40rem;
+  height: 40rem;
+  border-radius: 50%;
+  background: linear-gradient(
+    135deg,
+    #8db600,
+    #69ffdf,
+    #ffd700
+  ); /* Apple green, orange pink, yellow */
+  background-size: 300% 300%; /* For animation effect */
+  animation: gradientAnimation 6s ease infinite; /* Optional animation */
+}
+
+
+/* Optional animation for a dynamic gradient effect */
+@keyframes gradientAnimation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+#D1DDF5
